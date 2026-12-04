@@ -212,6 +212,13 @@ export const SERVICE_REGISTRY: ServiceEntry[] = [
     iconUrl: '/icons/findability-explorer.svg',
     description: 'How Tribelt is found by search engines and AI assistants',
   },
+  {
+    permission: 'OMNIGENT',
+    label: 'Omnigent',
+    url: buildServiceUrl('omnigent'),
+    iconUrl: '/icons/omnigent.svg',
+    description: 'Coding agents on the workstations, with their sessions',
+  },
 ]
 
 // Grantable from the admin page but without a web UI, so no tile.

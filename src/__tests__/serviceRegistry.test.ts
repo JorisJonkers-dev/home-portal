@@ -26,6 +26,7 @@ describe('service registry', () => {
     expect(permissions).toContain('TRIBELT')
     expect(permissions).toContain('GRIMOIRE')
     expect(permissions).toContain('FINDABILITY_EXPLORER')
+    expect(permissions).toContain('OMNIGENT')
   })
 
   it('every entry has required fields', () => {
