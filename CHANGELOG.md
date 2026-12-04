@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.0](https://github.com/JorisJonkers-dev/home-portal/compare/v0.15.3...v0.16.0) (2026-12-04)
+
+
+### Features
+
+* **apps:** add the Omnigent tile and permission to MyApps ([#127](https://github.com/JorisJonkers-dev/home-portal/issues/127)) ([e64bf63](https://github.com/JorisJonkers-dev/home-portal/commit/e64bf63682249771cbfc0dbb815cb2989c109205))
+
 ## [0.15.3](https://github.com/JorisJonkers-dev/home-portal/compare/v0.15.2...v0.15.3) (2026-11-19)
 
 
