@@ -228,6 +228,7 @@ const AUTH_API_SERVICE_PERMISSIONS = [
   'TRIBELT',
   'GRIMOIRE',
   'FINDABILITY_EXPLORER',
+  'OMNIGENT',
 ]
 
 describe('admin service permissions', () => {

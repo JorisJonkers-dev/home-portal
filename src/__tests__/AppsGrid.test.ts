@@ -77,6 +77,15 @@ describe('appsGrid', () => {
     expect(wrapper.get('a').attributes('href')).toBe('https://digital-strategy.jorisjonkers.dev/')
   })
 
+  it('renders the Omnigent card for a grantee, pointing at the server root', () => {
+    const authStore = useAuthStore()
+    authStore.roles = ['ROLE_USER', 'SERVICE_OMNIGENT']
+
+    const wrapper = mountGrid()
+    expect(wrapper.findAll('a')).toHaveLength(1)
+    expect(wrapper.get('a').attributes('href')).toBe('https://omnigent.jorisjonkers.dev/')
+  })
+
   it('renders the Hindsight card for a MEMORY_PRIVATE grantee, pointing at the dashboard', () => {
     const authStore = useAuthStore()
     authStore.roles = ['ROLE_USER', 'SERVICE_MEMORY_PRIVATE']
