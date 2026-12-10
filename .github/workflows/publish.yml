@@ -24,9 +24,6 @@ jobs:
       platforms: linux/amd64,linux/arm64
       image-name: home-portal
       version: ${{ github.ref_name }}
-      require-package-proxy: true
-    secrets:
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
     permissions:
       contents: read
       packages: write
@@ -68,7 +65,5 @@ jobs:
       project-file: deploy/home-portal.project.yml
       version: ${{ github.ref_name }}
       images-lock-artifact: ${{ needs.resolve-image-lock.outputs.fragment-images-lock-artifact }}
-      require-package-proxy: true
     secrets:
       ESTATE_DISPATCH_APP_PRIVATE_KEY: ${{ secrets.ESTATE_DISPATCH_APP_PRIVATE_KEY }}
-      PACKAGES_PROXY_TOKEN: ${{ secrets.PACKAGES_PROXY_TOKEN }}
