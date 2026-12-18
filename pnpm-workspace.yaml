@@ -8,6 +8,8 @@ minimumReleaseAgeExcludePrune: true
 # release reaches its consumers at once.
 minimumReleaseAgeExclude:
   - '@jorisjonkers-dev/*'
+  # Renovate security update: vue-i18n@11.4.22
+  - vue-i18n@11.4.22
 # Refuse a release whose publishing trust evidence is weaker than an earlier release's.
 trustPolicy: no-downgrade
 # Old releases published before their packages added provenance; locked here on purpose.
