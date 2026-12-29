@@ -19,8 +19,7 @@ defineEmits<{
   >
     <div class="rounded-lg border border-surface-border bg-surface-dark p-6 font-mono shadow-xl">
       <p class="mb-4 text-sm text-[var(--color-text-primary)]">
-        Delete user <span class="text-terminal-green">{{ username }}</span
-        >? This cannot be undone.
+        Delete user <span class="text-terminal-green">{{ username }}</span>? This cannot be undone.
       </p>
       <div class="flex justify-end gap-3">
         <button
