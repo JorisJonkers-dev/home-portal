@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.16.1](https://github.com/JorisJonkers-dev/home-portal/compare/v0.16.0...v0.16.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#119](https://github.com/JorisJonkers-dev/home-portal/issues/119)) ([6a7365d](https://github.com/JorisJonkers-dev/home-portal/commit/6a7365de3947cfe255a4f0896688479f0f71b589))
+* **deps:** update dependency vue-i18n to v11.4.22 [security] ([#130](https://github.com/JorisJonkers-dev/home-portal/issues/130)) ([61d2bb9](https://github.com/JorisJonkers-dev/home-portal/commit/61d2bb974abdd0f779a5873e31fd22ca4c8741ee))
+* **deps:** update minor and patch dependencies ([#118](https://github.com/JorisJonkers-dev/home-portal/issues/118)) ([c040fba](https://github.com/JorisJonkers-dev/home-portal/commit/c040fba2bd1f437ba7171f1f2ed9887e0dd90b6d))
+* **deps:** update minor and patch dependencies ([#143](https://github.com/JorisJonkers-dev/home-portal/issues/143)) ([8a7a070](https://github.com/JorisJonkers-dev/home-portal/commit/8a7a0701b11d8af4a967270961e9acbd4023b9a0))
+
 ## [0.16.0](https://github.com/JorisJonkers-dev/home-portal/compare/v0.15.3...v0.16.0) (2026-12-04)
 
 
